@@ -1,0 +1,3 @@
+Bass development is gaining more successใ
+gh repo edit <owner>/<repo> --add-topic base,base-chain,ethereum,layer2,blockchain
+gh repo edit aekthai/my-base-project --add-topic base,base-chain,layer2,smart-contracts
